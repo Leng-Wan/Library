@@ -1,0 +1,134 @@
+*
+{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+body
+{
+    margin:30px;
+    background-color: #064232;
+    color:white;
+}
+h1
+{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 50px;
+}
+
+.cards
+{
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding:20px;
+    margin:20px;
+    gap:20px;
+}
+
+.card 
+{
+    border:1px solid white;
+    border-radius: 10px;
+    padding:20px;
+    width:300px;
+    height: 250px;
+    font-size: large;
+    line-height: 30px;
+}
+.card-label
+{
+    font-weight: bold;
+}
+.add 
+{
+    border:1px solid green;
+    padding:10px;
+    cursor: pointer;
+}
+
+
+/* put this under your existing #book-form styles */
+.add, .close-form{
+  position: fixed;      /* sticks to the viewport */
+  right: 24px;          /* distance from right edge */
+  bottom: 24px;         /* distance from bottom edge */
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;        /* centers the text/icon */
+  place-items: center;
+  cursor: pointer;
+  z-index: 1000;        /* stays above content */
+}
+.hidden 
+{
+    display:none;
+}
+#book-form 
+{
+    width:500px;
+    margin: auto;
+    border:1px solid black;
+    border-radius: 10px;
+    padding:30px 30px;
+}
+#book-form h1 
+{
+    margin-bottom: 30px;
+}
+
+
+#book-form > div {
+  display: grid;
+  grid-template-columns: 160px 1fr; /* label width | input flexes */
+  align-items: center;
+  column-gap: 12px;
+  padding:10px;
+}
+
+#book-form label {
+  text-align: left;        /* labels line up neatly */
+  white-space: nowrap;      /* keep “Publication Date” on one line */
+  font-size: 20px;
+}
+
+#book-form input,
+#book-form select {
+  height: 36px;       /* match height for all */
+  padding: 6px 8px;   /* consistent padding */
+  font-size: 16px;    /* same font size */
+}
+
+
+/* submit button on its own line */
+#book-form #for-buttons 
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+#book-form #submitBtn, #resetBtn {
+  margin: 10px 40px 10px;       /* same as label column width */
+  padding:10px;
+  width:90px;
+}
+
+.edit_delete_btn
+{
+    display:flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap:20px;
+}
+
+.edit_delete_btn .editBtn, .edit_delete_btn .delBtn 
+{
+    padding:5px;
+    border-radius: 10px;
+    cursor: pointer;
+    border-color: #064232;
+}
